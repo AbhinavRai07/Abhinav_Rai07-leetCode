@@ -3,7 +3,7 @@ public:
     void rotate(vector<int>& nums, int k) {
        int size=nums.size();
         k=k%size;
-        int temp[100000];
+        vector<int> temp(k);
         for(int i=size-k;i<size;i++){
             temp[i-(size-k)]=nums[i];
         }
