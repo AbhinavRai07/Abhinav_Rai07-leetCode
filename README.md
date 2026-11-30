@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0509-fibonacci-number) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0189-rotate-array) |
 ## Hash Table
 |  |
 | ------- |
