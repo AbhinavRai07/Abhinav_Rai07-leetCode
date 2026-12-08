@@ -66,12 +66,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0125-valid-palindrome](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0344-reverse-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0344-reverse-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
