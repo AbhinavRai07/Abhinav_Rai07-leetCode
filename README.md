@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0728-self-dividing-numbers) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0191-number-of-1-bits](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 | [1009-complement-of-base-10-integer](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1009-complement-of-base-10-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
@@ -86,8 +88,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
