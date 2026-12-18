@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0189-rotate-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0704-binary-search) |
 ## Hash Table
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0013-roman-to-integer) |
+| [0217-contains-duplicate](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
@@ -115,5 +117,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
