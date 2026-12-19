@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0389-find-the-difference) |
 | [1009-complement-of-base-10-integer](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1009-complement-of-base-10-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0389-find-the-difference) |
 | [1844-replace-all-digits-with-characters](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0389-find-the-difference) |
 ## Binary Search
 |  |
 | ------- |
@@ -119,4 +122,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
