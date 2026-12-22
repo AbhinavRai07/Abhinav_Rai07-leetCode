@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0326-power-of-three) |
+| [0507-perfect-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0728-self-dividing-numbers) |
 | [1137-n-th-tribonacci-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1137-n-th-tribonacci-number) |
