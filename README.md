@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1952-three-divisors](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1952-three-divisors) |
 | [2169-count-operations-to-obtain-zero](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2169-count-operations-to-obtain-zero) |
+| [2427-number-of-common-factors](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2427-number-of-common-factors) |
 | [2651-calculate-delayed-arrival-time](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2651-calculate-delayed-arrival-time) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3360-stone-removal-game](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3360-stone-removal-game) |
@@ -57,10 +58,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1952-three-divisors) |
+| [2427-number-of-common-factors](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2427-number-of-common-factors) |
 ## Number Theory
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1952-three-divisors) |
+| [2427-number-of-common-factors](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2427-number-of-common-factors) |
 ## Prime Factorization
 |  |
 | ------- |
@@ -148,4 +151,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
