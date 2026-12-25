@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0189-rotate-array) |
+| [0223-rectangle-area](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0326-power-of-three) |
@@ -159,4 +160,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2427-number-of-common-factors) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
