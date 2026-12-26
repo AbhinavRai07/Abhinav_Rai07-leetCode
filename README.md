@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2169-count-operations-to-obtain-zero](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [3360-stone-removal-game](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0704-binary-search) |
+| [3842-toggle-light-bulbs](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0389-find-the-difference) |
+| [3842-toggle-light-bulbs](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -134,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0389-find-the-difference) |
+| [3842-toggle-light-bulbs](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3842-toggle-light-bulbs) |
 ## Newton's Method
 |  |
 | ------- |
