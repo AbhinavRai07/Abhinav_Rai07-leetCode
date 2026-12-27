@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2651-calculate-delayed-arrival-time](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2651-calculate-delayed-arrival-time) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3360-stone-removal-game](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2169-count-operations-to-obtain-zero](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [3360-stone-removal-game](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0389-find-the-difference) |
 | [1844-replace-all-digits-with-characters](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
