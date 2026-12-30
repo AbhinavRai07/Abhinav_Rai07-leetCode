@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0389-find-the-difference) |
 | [1844-replace-all-digits-with-characters](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0704-binary-search) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0389-find-the-difference) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
@@ -178,4 +181,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0223-rectangle-area](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/0223-rectangle-area) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AbhinavRai07/Abhinav_Rai07-leetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
